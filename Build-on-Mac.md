@@ -13,7 +13,7 @@ Here the steps to build: (I'm still working on that)
 ##installing cmake (This is for linux, it doesn't work for mac)##
 sudo apt-get install cmake cmake-curses-gui g++ build-essential
 
-## Clone ##
+## Clone the repository and build OCE ##
 1. ```git clone --recursive https://github.com/erossignon/node-occ.git```
 2. Change directory to node-occ ```cd node-occ```
 3. Build OCE: ```sh prepare_build.sh````
