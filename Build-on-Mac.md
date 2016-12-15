@@ -6,6 +6,13 @@ Here the steps to build: (I'm still working on that)
 
 2. Install NodeJS: `brew install node`
 
+3. Install Node-gyp: `sudo npm install node-gyp -g`
+
+4. Install Mocha: `sudo npm install mocha -g``
+
+
+
+
 
 
 
