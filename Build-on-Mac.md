@@ -8,7 +8,10 @@ Here the steps to build: (I'm still working on that)
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. Install NodeJS: `brew install node`
+2. Install NodeJS: 
+```
+brew install node
+```
 
 3. Install Node-gyp: `sudo npm install node-gyp -g`
 
