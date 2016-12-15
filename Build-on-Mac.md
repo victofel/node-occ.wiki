@@ -4,9 +4,7 @@ Here the steps to build: (I'm still working on that)
 
 1. Install Homebrew:
 
-```
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 
 
