@@ -13,7 +13,9 @@ Here the steps to build: (I'm still working on that)
 brew install node
 ```
 - Install Node-gyp: 
-```sudo npm install node-gyp -g```
+```
+sudo npm install node-gyp -g
+```
 
 4. Install Mocha: `sudo npm install mocha -g``
 
