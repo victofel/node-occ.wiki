@@ -2,13 +2,13 @@ Here the steps to build: (I'm still working on that)
 
 ## Requirements ##
 
-1. Install Homebrew: 
+- Install Homebrew: 
 
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-2. Install NodeJS: 
+- Install NodeJS: 
 ```
 brew install node
 ```
