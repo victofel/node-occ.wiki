@@ -1,1 +1,19 @@
+Here the steps to build: (I'm still working on that)
+
 ## Requirements ##
+
+1. Install Homebrew:
+
+    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+
+
+
+
+# installing nodejs and gyp utility to build extensions
+sudo apt-get install nodejs npm
+sudo npm install node-gyp -g
+sudo npm install mocha -g
+
+#installing cmake
+sudo apt-get install cmake cmake-curses-gui g++ build-essential
