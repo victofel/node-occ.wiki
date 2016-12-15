@@ -17,7 +17,10 @@ brew install node
 sudo npm install node-gyp -g
 ```
 
-4. Install Mocha: `sudo npm install mocha -g``
+- Install Mocha: 
+```
+sudo npm install mocha -g
+```
 
 ##installing cmake (This is for linux, it doesn't work for mac)##
 sudo apt-get install cmake cmake-curses-gui g++ build-essential
