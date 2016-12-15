@@ -10,6 +10,20 @@ Here the steps to build: (I'm still working on that)
 
 4. Install Mocha: `sudo npm install mocha -g``
 
+#installing cmake (This is for linux, it doesn't work for mac)
+sudo apt-get install cmake cmake-curses-gui g++ build-essential
+
+## Clone ##
+
+1. ```git clone --recursive https://github.com/erossignon/node-occ.git```
+
+cd node-occ
+sh prepare_build.sh
+npm install
+node-gyp configure
+node-gyp build
+mocha
+
 
 
 
