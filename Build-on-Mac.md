@@ -22,6 +22,11 @@ sudo npm install node-gyp -g
 sudo npm install mocha -g
 ```
 
+- Install Cmake
+```
+brew install cmake
+```
+
 ##installing cmake (This is for linux, it doesn't work for mac)##
 sudo apt-get install cmake cmake-curses-gui g++ build-essential
 
