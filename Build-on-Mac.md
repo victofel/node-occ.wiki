@@ -2,30 +2,12 @@ Here the steps to build: (I'm still working on that)
 
 ## Requirements ##
 
-- Install Homebrew: 
+- Install Homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-
-- Install NodeJS: 
-```
-brew install node
-```
-- Install Node-gyp: 
-```
-sudo npm install node-gyp -g
-```
-
-- Install Mocha: 
-```
-sudo npm install mocha -g
-```
-
-- Install Cmake
-```
-brew install cmake
-```
+- Install NodeJS: `brew install node`
+- Install Node-gyp: `sudo npm install node-gyp -g`
+- Install Mocha: `sudo npm install mocha -g`
+- Install Cmake: `brew install cmake`
 
 ##installing cmake (This is for linux, it doesn't work for mac)##
 sudo apt-get install cmake cmake-curses-gui g++ build-essential
