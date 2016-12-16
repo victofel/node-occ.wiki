@@ -23,11 +23,12 @@ I don't like the solution but I edit the file gettime_osx.h and I delete the enu
 
 Now is a good time to grap a cup of coffee! :)
 
-4. ```npm install```
-5. ```node-gyp configure```
-6. ```node-gyp build```
-7. ```mocha```
+- `npm install`
+- `node-gyp configure`
+- `node-gyp build`
+- `mocha`
 
-cd sample
-npm install
-node app.js
+## Execute the sample ##
+- `cd sample`
+- `npm install`
+- `node app.js`
