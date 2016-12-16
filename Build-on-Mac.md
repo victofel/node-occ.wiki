@@ -45,3 +45,7 @@ Now is a good time to grap a cup of coffee! :)
 5. ```node-gyp configure```
 6. ```node-gyp build```
 7. ```mocha```
+
+cd sample
+npm install
+node app.js
