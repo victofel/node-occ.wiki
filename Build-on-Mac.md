@@ -33,7 +33,18 @@ sudo apt-get install cmake cmake-curses-gui g++ build-essential
 ## Clone the repository and build OCE ##
 1. ```git clone --recursive https://github.com/erossignon/node-occ.git```
 2. Change directory to node-occ ```cd node-occ```
-3. Build OCE: ```sh prepare_build.sh````
+3. Build OCE: ```sh prepare_build.sh```
+
+Now is a good time to grap a cup of coffee! :)
+
+Error:
+
+`node-occ/oce/src/OSD/gettime_osx.h:81:5: error: 
+      redefinition of enumerator '_CLOCK_REALTIME'
+    CLOCK_REALTIME,
+`
+
+
 4. ```npm install```
 5. ```node-gyp configure```
 6. ```node-gyp build```
