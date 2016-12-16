@@ -13,9 +13,9 @@ Here the steps to build: (I'm still working on that)
 - Install XCode Command Line: `xcode-select --install`
 
 ## Clone the repository and build OCE ##
-1. ```git clone --recursive https://github.com/erossignon/node-occ.git```
-2. Change directory to node-occ ```cd node-occ```
-3. Build OCE: ```sh prepare_build.sh```
+- Clone the repository: `git clone --recursive https://github.com/erossignon/node-occ.git`
+- Change directory to node-occ `cd node-occ`
+- Build OCE: `sh prepare_build.sh`
 
 **NOTE: In my case, it drops me an error:
 `node-occ/oce/src/OSD/gettime_osx.h:81:5: error: redefinition of enumerator '_CLOCK_REALTIME'`
