@@ -8,6 +8,7 @@ Here the steps to build: (I'm still working on that)
 - Install Node-gyp: `sudo npm install node-gyp -g`
 - Install Mocha: `sudo npm install mocha -g`
 - Install Cmake: `brew install cmake`
+- Install Cmake GUI: `sudo port install cmake +gui` (To install Port, please [click here](https://www.macports.org/install.php)) 
 
 ##installing cmake (This is for linux, it doesn't work for mac)##
 sudo apt-get install cmake cmake-curses-gui g++ build-essential
