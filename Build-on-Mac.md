@@ -35,10 +35,9 @@ sudo apt-get install cmake cmake-curses-gui g++ build-essential
 2. Change directory to node-occ ```cd node-occ```
 3. Build OCE: ```sh prepare_build.sh```
 
-**NOTE: In my case, it drops me an error:**
-node-occ/oce/src/OSD/gettime_osx.h:81:5: error: redefinition of enumerator '_CLOCK_REALTIME'
-I don't like the solution but I edit the file gettime_osx.h and I delete the enumerator definition.
-
+**NOTE: In my case, it drops me an error:
+`node-occ/oce/src/OSD/gettime_osx.h:81:5: error: redefinition of enumerator '_CLOCK_REALTIME'`
+I don't like the solution but I edit the file gettime_osx.h and I delete the enumerator definition.**
 
 Now is a good time to grap a cup of coffee! :)
 
