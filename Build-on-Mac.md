@@ -1,4 +1,4 @@
-Here the steps to build: (I'm still working on that)
+Here the steps to build on Mac OS:
 
 ## Requirements ##
 
